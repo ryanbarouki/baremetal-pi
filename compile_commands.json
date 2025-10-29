@@ -1,0 +1,77 @@
+[
+ {
+  "directory": "/Users/ryanbarouki/Documents/Dev/baremetal-pi",
+  "arguments": [
+   "aarch64-linux-gnu-gcc",
+   "-Wall",
+   "-nostdlib",
+   "-nostartfiles",
+   "-ffreestanding",
+   "-Iinclude",
+   "-mgeneral-regs-only",
+   "-MMD",
+   "-c",
+   "src/kernel.c",
+   "-o",
+   "build/kernel_c.o"
+  ],
+  "file": "src/kernel.c"
+ },
+ {
+  "directory": "/Users/ryanbarouki/Documents/Dev/baremetal-pi",
+  "arguments": [
+   "aarch64-linux-gnu-gcc",
+   "-Wall",
+   "-nostdlib",
+   "-nostartfiles",
+   "-ffreestanding",
+   "-Iinclude",
+   "-mgeneral-regs-only",
+   "-MMD",
+   "-c",
+   "src/mini_uart.c",
+   "-o",
+   "build/mini_uart_c.o"
+  ],
+  "file": "src/mini_uart.c"
+ },
+ {
+  "directory": "/Users/ryanbarouki/Documents/Dev/baremetal-pi",
+  "arguments": [
+   "aarch64-linux-gnu-gcc",
+   "-Iinclude",
+   "-MMD",
+   "-c",
+   "src/boot.S",
+   "-o",
+   "build/boot_s.o"
+  ],
+  "file": "src/boot.S"
+ },
+ {
+  "directory": "/Users/ryanbarouki/Documents/Dev/baremetal-pi",
+  "arguments": [
+   "aarch64-linux-gnu-gcc",
+   "-Iinclude",
+   "-MMD",
+   "-c",
+   "src/mm.S",
+   "-o",
+   "build/mm_s.o"
+  ],
+  "file": "src/mm.S"
+ },
+ {
+  "directory": "/Users/ryanbarouki/Documents/Dev/baremetal-pi",
+  "arguments": [
+   "aarch64-linux-gnu-gcc",
+   "-Iinclude",
+   "-MMD",
+   "-c",
+   "src/utils.S",
+   "-o",
+   "build/utils_s.o"
+  ],
+  "file": "src/utils.S"
+ }
+]
